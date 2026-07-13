@@ -1,1 +1,0 @@
-# drone_mission_planner
